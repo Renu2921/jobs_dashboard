@@ -1,4 +1,4 @@
-// src/components/JobRow.jsx
+
 
 import { useState } from "react";
 import ActionMenu from "./ActiveMenu";

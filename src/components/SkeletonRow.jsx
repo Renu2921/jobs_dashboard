@@ -1,4 +1,4 @@
-// src/components/SkeletonCard.jsx
+
 
 export default function SkeletonCard() {
   return (

@@ -1,4 +1,4 @@
-// src/components/JobTable.jsx
+
 
 import JobRow from "./JobRow";
 

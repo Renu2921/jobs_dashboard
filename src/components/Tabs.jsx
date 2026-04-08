@@ -1,4 +1,4 @@
-// src/components/Tabs.jsx
+
 
 export default function Tabs({ activeTab, setActiveTab }) {
   const tabs = ["active", "draft", "closed"];

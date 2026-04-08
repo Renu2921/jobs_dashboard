@@ -1,4 +1,4 @@
-// src/components/SummaryCards.jsx
+
 
 export default function SummaryCards({ jobs }) {
   const openJobs = jobs.filter(j => j.status === "active").length;
